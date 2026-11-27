@@ -133,6 +133,8 @@ This project is divided into six distinct stages. For deep dives into the method
 | 🔵 | **False Positives** | Genuine reviews flagged as deceptive | Human-in-the-loop threshold for high-value moderation |
 
 ---
+
+- Deployed model : https://fake-review-detection-nu.vercel.app/
 > *Developed for 23CSE452 Business Analytics course. All data anonymized for academic purposes.*
 
 
